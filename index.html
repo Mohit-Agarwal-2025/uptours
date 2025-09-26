@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="https://img.freepik.com/premium-vector/tourism-logo-icon-brand-identity-sign-symbol_880781-1895.jpg" type="image/x-icon">
+    <title>UP Tours | Welcome To U.P. Tours</title>
+    <!-- Bootstrap Css Link Writtent Down  FROm This Website : https://getbootstrap.com/docs/5.2/getting-started/introduction/-->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <!--Font Awsome Link Written Down FROm This Website :  https://cdnjs.com/libraries/font-awesome  -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!-- Colour Option :: primary, secondary, info, warning, danger, success -->
+<nav class="navbar navbar-expand-lg bg-info"> 
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html"><i class="fa-solid fa-route"></i> UP TOURS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="aboutus.html">About Us</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Destinations
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="agra.html">Agra</a></li>
+            <li><a class="dropdown-item" href="fatehpur_sikri.html">Fatehpur Sikri</a></li>
+            <li><a class="dropdown-item" href="lucknow.html">Lucknow</a></li>
+            <li><a class="dropdown-item" href="varanasi.html">Varanasi</a></li>
+            <li><a class="dropdown-item" href="mathura.html">Mathura</a></li>
+
+          </ul>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact Us</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <!-- <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"> -->
+        <button class="btn btn-dark" type="button" data-bs-toggle="modal" data-bs-target="#exampleModal">Get Brochure</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel"><i class="fa-solid fa-circle-info"></i> Get More Information</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+<form>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label" >Email address</label>
+    <input type="email" class="form-control" placeholder="Enter your email address" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+  </div>
+  <div class="mb-3">
+    <label for="name" class="form-label">Name</label>
+    <input type="text" class="form-control" placeholder="Enter your name" id="name">
+  </div>
+  <div class="mb-3">
+    <label for="message" class="form-label">Message</label>
+    <textarea class="form-control"   placeholder="Enter your message" name="text" id="text"></textarea>
+  </div>
+</form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-info">Submit</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://cdn.pixabay.com/photo/2018/01/16/20/39/india-3086808_1280.jpg" class="d-block w-100" alt="Banaras" height="500">
+    </div>
+    <div class="carousel-item">
+      <img src="https://t4.ftcdn.net/jpg/01/45/41/29/360_F_145412948_LsgC7zqFoXgxaEj9YP9Jd8ZYXiJMNa9Y.jpg" class="d-block w-100" alt="Mathura" height="500">
+    </div>
+    <div class="carousel-item">
+      <img src="https://t4.ftcdn.net/jpg/04/37/75/97/360_F_437759735_EdmeekgnZ7rk8x3cyXi2yBfWJSGSSsCX.jpg" class="d-block w-100" alt="Vrindavan" height="500">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+   <h1 class="text-center mt-5" >UP TOURS</h1>
+   <p class="text-center text-info mt-1 fw-bold mb-4">Explore</p>
+   <div class="container ">
+<div  class="row mb-3" >
+  <div class="col-md-4">
+    <div class="card" style="width: 18rem;">
+  <img src="https://c4.wallpaperflare.com/wallpaper/320/1011/669/taj-mahal-agra-india-4k-wallpaper-preview.jpg" height="200" class="card-img-top" alt="Agra">
+  <div class="card-body">
+    <h5 class="card-title">Agra</h5>
+    <p class="card-text">Agra is a historic city in India, renowned worldwide for the iconic Taj Mahal.</p>
+    <a href="#" class="btn btn-info" type="button" data-bs-toggle="modal" data-bs-target="#exampleModal">Contact For Details</a>
+  </div>
+</div>
+  </div>
+  <div class="col-md-4">
+    <div class="card" style="width: 18rem;">
+  <img src="https://media.istockphoto.com/id/497055654/photo/general-view-of-kumbh-mela-festival-in-allahabad-india.jpg?s=612x612&w=0&k=20&c=W-_OXSlRX6sFl1kXPML5MCwEhE17RgaYo1CNt1l2Y8w=" height="200" class="card-img-top" alt="Prayagraj">
+  <div class="card-body">
+    <h5 class="card-title">Prayagraj</h5>
+    <p class="card-text">Prayagraj is a sacred city in India, famous for the Triveni Sangam, where the Ganga, Yamuna, and mythical Saraswati rivers meet.</p>
+    <a href="#" class="btn btn-info" type="button" data-bs-toggle="modal" data-bs-target="#exampleModal">Contact For Details</a>
+  </div>
+</div>
+  </div>
+  <div class="col-md-4">
+    <div class="card" style="width: 18rem;">
+  <img src="https://images.unsplash.com/photo-1688287580970-70fe8e0f4bef?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bHVja25vd3xlbnwwfHwwfHx8MA%3D%3D" height="200" class="card-img-top" alt="Lucknow">
+  <div class="card-body">
+    <h5 class="card-title">Lucknow</h5>
+    <p class="card-text">Lucknow, the capital of Uttar Pradesh, is renowned for its rich Nawabi heritage, tehzeeb (etiquette), and exquisite cuisine.</p>
+    <a href="#" class="btn btn-info" type="button" data-bs-toggle="modal" data-bs-target="#exampleModal">Contact For Details</a>
+  </div>
+</div>
+  </div>
+</div>
+<div  class="row">
+  <div class="col-md-4">
+    <div class="card" style="width: 18rem;">
+  <img src="https://c0.wallpaperflare.com/preview/468/52/1015/india-varanasi-ganga-temple.jpg" height="200" class="card-img-top" alt="Banaras">
+  <div class="card-body">
+    <h5 class="card-title">Banaras</h5>
+    <p class="card-text">Banaras, also known as Varanasi, is one of the oldest living cities in the world, revered as the spiritual capital of India.</p>
+    <a href="#" class="btn btn-info" type="button" data-bs-toggle="modal" data-bs-target="#exampleModal">Contact For Details</a>
+  </div>
+</div>
+  </div>
+  <div class="col-md-4">
+    <div class="card" style="width: 18rem;">
+  <img src="https://media.istockphoto.com/id/825268350/photo/hardiwar.jpg?s=612x612&w=0&k=20&c=eCQt-N-2-wVm_imfNFtRyOPds8-NVLuoxTkHQ8N0ESg=" height="200" class="card-img-top" alt="Haridwar">
+  <div class="card-body">
+    <h5 class="card-title">Haridwar</h5>
+    <p class="card-text">Haridwar is a sacred gateway to the Himalayas where the Ganga enters the plains and devotees gather for spiritual purification.</p>
+    <a href="#" class="btn btn-info" type="button" data-bs-toggle="modal" data-bs-target="#exampleModal">Contact For Details</a>
+  </div>
+</div>
+  </div>
+  <div class="col-md-4">
+    <div class="card" style="width: 18rem;">
+  <img src="https://plus.unsplash.com/premium_photo-1697730334768-6e65fa8fded0?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8YXlvZGh5YXxlbnwwfHwwfHx8MA%3D%3D" height="200" class="card-img-top" alt="Ayodhya">
+  <div class="card-body">
+    <h5 class="card-title">Ayodhya</h5>
+    <p class="card-text">Ayodhya is the sacred birthplace of Lord Shri Ram and a timeless center of Hindu faith and devotion.</p>
+    <a href="#" class="btn btn-info" type="button" data-bs-toggle="modal" data-bs-target="#exampleModal">Contact For Details</a>
+  </div>
+</div>
+  </div>
+</div>
+   </div>
+
+
+
+   
+<footer class="py-3 my-4">
+    <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+      <li class="nav-item"><a href="index.html" class="nav-link px-2 text-muted">Home</a></li>
+      <li class="nav-item"><a href="aboutus.html" class="nav-link px-2 text-muted">About Us</a></li>
+      <li class="nav-item"><a href="contact.html" class="nav-link px-2 text-muted">Contact Us </a></li>
+    </ul>
+    <p class="text-center text-muted">© 2025 UP TOURS</p>
+  </footer>
+
+
+
+
+    <!-- Bootstrap Java Script Link Writtent Down  FROm This Website : https://getbootstrap.com/docs/5.2/getting-started/introduction/-->
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+
+
+</body>
+</html>
